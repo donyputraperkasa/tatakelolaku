@@ -1,8 +1,8 @@
-import React from 'react'
+import React, { useEffect, useState } from 'react'
 import catImg from './cat.png'
 
 interface GlobalLoadingProps {
-  isLoading: boolean
+  isLoading?: boolean
   text?: string
 }
 
@@ -10,7 +10,16 @@ export const GlobalLoading: React.FC<GlobalLoadingProps> = ({
   isLoading,
   text = 'bentar yaaa',
 }) => {
-  if (!isLoading) return null
+  const [autoLoading, setAutoLoading] = useState(true)
+
+  useEffect(() => {
+    if (isLoading !== undefined) return
+    const timer = window.setTimeout(() => setAutoLoading(false), 750)
+    return () => clearTimeout(timer)
+  }, [isLoading])
+
+  const visible = isLoading !== undefined ? isLoading : autoLoading
+  if (!visible) return null
 
   return (
     <div className="satelyd-loading-backdrop" role="status" aria-live="polite">
