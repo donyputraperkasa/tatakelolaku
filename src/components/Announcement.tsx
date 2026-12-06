@@ -1,5 +1,5 @@
 import React, { useState } from 'react'
-import { FileCheck2, Info, Video, FileSpreadsheet } from 'lucide-react'
+import { FileCheck2, Info, FileSpreadsheet } from 'lucide-react'
 import { RecordModal } from './RecordModal'
 import type { AnnouncementProps } from '../types'
 
