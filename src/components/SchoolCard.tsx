@@ -1,6 +1,7 @@
 import React, { useState } from 'react'
-import { FolderOpen, HelpCircle, School, Video } from 'lucide-react'
+import { FolderOpen, HelpCircle, School, Video, UserPlus } from 'lucide-react'
 import type { SchoolCardProps } from '../types'
+import { getPtkLink } from '../data/link-ptk'
 import { SchoolDocsModal } from './DocsModal'
 import { ZoomModal } from './ZoomModal'
 
@@ -17,6 +18,18 @@ export const SchoolCard: React.FC<SchoolCardProps> = ({ item, onMissingLink }) =
     `Halo, saya dari *${item.school}* membutuhkan bantuan terkait tata kelola data sekolah (Kurikulum / PIME / Aset / Pegawai / Supervisi & Evaluasi).`
   )
   const helpUrl = `https://wa.me/${formattedWa}?text=${waMessage}`
+  const ptkLink = getPtkLink(item.jenjang)
+  const hasPtkLink = ptkLink.trim() !== ''
+  const handlePtkClick = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    if (!hasPtkLink) {
+      e.preventDefault()
+      if (onMissingLink) {
+        onMissingLink(item.school, 'Tambah PTK')
+      } else {
+        alert(`Link Tambah PTK untuk ${item.school} belum tersedia.`)
+      }
+    }
+  }
 
   return (
     <>
@@ -53,7 +66,7 @@ export const SchoolCard: React.FC<SchoolCardProps> = ({ item, onMissingLink }) =
             </button>
           </div>
 
-          <div className="buttons-row-one">
+          <div className="buttons-row-two">
             <a
               href={helpUrl}
               target="_blank"
@@ -63,6 +76,18 @@ export const SchoolCard: React.FC<SchoolCardProps> = ({ item, onMissingLink }) =
             >
               <HelpCircle size={19} className="btn-icon" />
               <span>Hubungi Kami</span>
+            </a>
+
+            <a
+              href={hasPtkLink ? ptkLink : '#'}
+              target={hasPtkLink ? '_blank' : undefined}
+              rel="noopener noreferrer"
+              onClick={handlePtkClick}
+              className="card-btn btn-ptk"
+              title={hasPtkLink ? 'Buka formulir tambah PTK' : 'Link tambah PTK belum diisi'}
+            >
+              <UserPlus size={19} className="btn-icon" />
+              <span>Tambah PTK</span>
             </a>
           </div>
         </div>

@@ -18,14 +18,14 @@ export const Announcement: React.FC<AnnouncementProps> = ({ onMissingRecordLink 
           Unduh Template File
         </a>
 
-        <button
+        {/* <button
           type="button"
           onClick={() => setIsRecordModalOpen(true)}
           className="quick-link-btn quick-link-record"
         >
           <Video size={18} />
           Record
-        </button>
+        </button> */}
 
         <a
           href="/template-aset.xlsx"

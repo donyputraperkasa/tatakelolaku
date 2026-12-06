@@ -630,6 +630,24 @@
   background-color: #e2e8f0;
 }
 
+/* 8. Button Tambah PTK (Soft Violet / PSDM) */
+.btn-ptk {
+  min-height: 48px;
+  background-color: #f5f3ff;
+  color: #6d28d9;
+  border-color: #ddd6fe;
+}
+
+.btn-ptk:hover {
+  background-color: #ede9fe;
+  border-color: #c4b5fd;
+  box-shadow: 0 6px 16px rgba(109, 40, 217, 0.08);
+}
+
+.btn-ptk:active {
+  background-color: #ddd6fe;
+}
+
 /* Zoom Modal Styles */
 .zoom-modal-icon {
   background: #f0f9ff !important;

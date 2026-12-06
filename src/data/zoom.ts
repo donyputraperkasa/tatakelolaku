@@ -78,7 +78,16 @@ const schools: LinkZoom[] = [
   },
   { id: 8, jenjang: 'SMP', school: 'SMP BOPKRI 5 Yogyakarta', date: '', time: '', link: '', description: '', record: '' },
   { id: 9, jenjang: 'SMP', school: 'SMP BOPKRI Godean', date: '', time: '', link: '', description: '', record: '' },
-  { id: 10, jenjang: 'SMP', school: 'SMP BOPKRI Wonosari', date: '', time: '', link: '', description: '', record: '' },
+  { 
+    id: 10, 
+    jenjang: 'SMP', 
+    school: 'SMP BOPKRI Wonosari', 
+    date: '', 
+    time: '11.00-12.00 WIB', 
+    link: 'https://us06web.zoom.us/j/83397922218?pwd=T1IU36zcOFa0w8vDLEBuZwpPGfJEG0.1', 
+    description: 'Pertemuan dengan PLT Kepala Sekolah', 
+    record: '' 
+  },
   { id: 11, jenjang: 'SMP', school: 'SMP BOPKRI 1 Wates', date: '', time: '', link: '', description: '', record: '' },
 
   // ==================== SD ====================
@@ -107,7 +116,15 @@ const schools: LinkZoom[] = [
   },
   { id: 17, jenjang: 'SD', school: 'SD BOPKRI Sidomulyo 2', date: '', time: '', link: '', description: '', record: '' },
   { id: 18, jenjang: 'SD', school: 'SD BOPKRI Planjan', date: '', time: '', link: '', description: '', record: '' },
-  { id: 19, jenjang: 'SD', school: 'SD BOPKRI Palihan', date: '', time: '', link: '', description: '', record: '' },
+  { id: 19, 
+    jenjang: 'SD', 
+    school: 'SD BOPKRI Palihan', 
+    date: '', 
+    time: '10.00-11.00 WIB', 
+    link: 'https://us06web.zoom.us/j/83397922218?pwd=T1IU36zcOFa0w8vDLEBuZwpPGfJEG0.1', 
+    description: 'Pertemuan kepala sekolah', 
+    record: '' 
+  },
   { id: 20, jenjang: 'SD', school: 'SD BOPKRI Wonosari II', date: '', time: '', link: '', description: '', record: '' },
   { id: 21, jenjang: 'SD', school: 'SD BOPKRI Wates 1', date: '', time: '', link: '', description: '', record: '' },
   { id: 22, jenjang: 'SD', school: 'SD BOPKRI Temon', date: '', time: '', link: '', description: '', record: '' },
