@@ -83,8 +83,8 @@ const schools: LinkZoom[] = [
     jenjang: 'SMP', 
     school: 'SMP BOPKRI Wonosari', 
     date: '', 
-    time: '11.00-12.00 WIB', 
-    link: 'https://us06web.zoom.us/j/83397922218?pwd=T1IU36zcOFa0w8vDLEBuZwpPGfJEG0.1', 
+    time: '', 
+    link: '', 
     description: 'Pertemuan dengan PLT Kepala Sekolah', 
     record: '' 
   },
@@ -120,8 +120,8 @@ const schools: LinkZoom[] = [
     jenjang: 'SD', 
     school: 'SD BOPKRI Palihan', 
     date: '', 
-    time: '10.00-11.00 WIB', 
-    link: 'https://us06web.zoom.us/j/83397922218?pwd=T1IU36zcOFa0w8vDLEBuZwpPGfJEG0.1', 
+    time: '', 
+    link: '', 
     description: 'Pertemuan kepala sekolah', 
     record: '' 
   },
