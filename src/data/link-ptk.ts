@@ -1,8 +1,9 @@
 import type { Jenjang } from '../types'
 
 // Link formulir Daftar / Tambah PTK per kelompok jenjang
+// const linkDinas = 'https://bit.ly/usulandapodikptkbaruswasta' // SMA, SMK
+const linkDinas = '' // SMA, SMK
 const linkYayasan = 'https://forms.gle/tkd5cH2a9ML9x9Ax7' // TK, SD, SMP
-const linkDinas = 'https://bit.ly/usulandapodikptkbaruswasta' // SMA, SMK
 // password = 18121945
 
 export const ptkLinks: Record<Jenjang, string> = {
